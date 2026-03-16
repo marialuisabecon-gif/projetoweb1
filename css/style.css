@@ -1,0 +1,16 @@
+nav {
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+}
